@@ -1,0 +1,117 @@
+.message-container {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    max-width: 85%;
+    animation: fadeIn 0.4s ease-out forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.user-alignment {
+    flex-direction: row-reverse;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.ai-alignment {
+    flex-direction: row;
+    align-self: flex-start;
+    margin-right: auto;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.ai-avatar {
+    background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple));
+    color: white;
+}
+
+.user-avatar {
+    background: #2a2a35;
+    color: var(--text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.message-bubble {
+    padding: 14px 18px;
+    border-radius: 18px;
+    position: relative;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ai-bubble {
+    background: rgba(30, 30, 40, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--text-primary);
+    border-top-left-radius: 4px;
+    /* Distinct styling */
+}
+
+.user-bubble {
+    background: linear-gradient(135deg, #2a2a35, #1f1f2e);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-top-right-radius: 4px;
+}
+
+.message-content p {
+    margin: 0 0 10px;
+}
+
+.message-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Markdown Styles within Bubble */
+.message-content code {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.85em;
+    color: #ff79c6;
+}
+
+.message-content pre {
+    background: #1a1a22;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 10px 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.message-content pre code {
+    background: transparent;
+    padding: 0;
+    color: #f8f8f2;
+}
+
+.timestamp {
+    display: block;
+    font-size: 0.70rem;
+    margin-top: 6px;
+    opacity: 0.5;
+    text-align: right;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
