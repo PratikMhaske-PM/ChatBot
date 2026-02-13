@@ -143,7 +143,7 @@ function App() {
     <div className="app-container">
       <BackgroundVideo />
 
-      <div className="mobile-menu-btn-container">
+      <div className={`mobile-menu-btn-container ${isSidebarOpen ? 'hidden' : ''}`}>
         <button
           className="mobile-menu-btn"
           onClick={() => setIsSidebarOpen(true)}
