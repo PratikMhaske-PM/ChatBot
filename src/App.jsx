@@ -3,6 +3,7 @@ import Sidebar from './components/Sidebar';
 import ChatContainer from './components/ChatContainer';
 import BackgroundVideo from './components/BackgroundVideo';
 import './App.css';
+import { Menu } from 'lucide-react';
 
 function App() {
   // State
@@ -141,6 +142,16 @@ function App() {
   return (
     <div className="app-container">
       <BackgroundVideo />
+
+      <div className="mobile-menu-btn-container">
+        <button
+          className="mobile-menu-btn"
+          onClick={() => setIsSidebarOpen(true)}
+          aria-label="Open Menu"
+        >
+          <Menu size={24} />
+        </button>
+      </div>
 
       <Sidebar
         isOpen={isSidebarOpen}

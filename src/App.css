@@ -41,4 +41,33 @@
     margin-left: 0 !important;
     width: 100%;
   }
+
+  .mobile-menu-btn-container {
+    display: block;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 50;
+  }
+
+  .mobile-menu-btn {
+    background: rgba(13, 13, 18, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Hide on Desktop */
+@media (min-width: 769px) {
+  .mobile-menu-btn-container {
+    display: none;
+  }
 }
